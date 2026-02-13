@@ -1,0 +1,8 @@
+{
+  "name": "OmniSync - All-in-One Organizer",
+  "description": "A high-performance personal organizer combining calendar scheduling with conflict detection, a multimedia diary, goal tracking, and simulated Gmail integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

@@ -1,0 +1,77 @@
+
+export type Language = 'en' | 'es' | 'fr' | 'de';
+
+export const translations = {
+  en: {
+    schedule: 'Schedule',
+    diary: 'Diary',
+    goals: 'Goals',
+    gmail: 'Gmail',
+    settings: 'Settings',
+    newTask: 'New Task',
+    addMedia: 'Add Media',
+    save: 'Save',
+    edit: 'Edit',
+    delete: 'Delete',
+    language: 'Language',
+    clearData: 'Reset All Data',
+    milestones: 'Strategy & Milestones',
+    importGoal: 'Import as Goal',
+    importTask: 'Import as Task',
+    progress: 'Mastery Level'
+  },
+  es: {
+    schedule: 'Horario',
+    diary: 'Diario',
+    goals: 'Objetivos',
+    gmail: 'Gmail',
+    settings: 'Ajustes',
+    newTask: 'Nueva Tarea',
+    addMedia: 'Añadir Media',
+    save: 'Guardar',
+    edit: 'Editar',
+    delete: 'Eliminar',
+    language: 'Idioma',
+    clearData: 'Borrar todo',
+    milestones: 'Estrategia y Hitos',
+    importGoal: 'Importar Objetivo',
+    importTask: 'Importar Tarea',
+    progress: 'Nivel de Maestría'
+  },
+  fr: {
+    schedule: 'Calendrier',
+    diary: 'Journal',
+    goals: 'Objectifs',
+    gmail: 'Gmail',
+    settings: 'Paramètres',
+    newTask: 'Nouvelle Tâche',
+    addMedia: 'Ajouter Média',
+    save: 'Enregistrer',
+    edit: 'Modifier',
+    delete: 'Supprimer',
+    language: 'Langue',
+    clearData: 'Réinitialiser',
+    milestones: 'Stratégie et Jalons',
+    importGoal: 'Importer Objectif',
+    importTask: 'Importer Tâche',
+    progress: 'Niveau de Maîtrise'
+  },
+  de: {
+    schedule: 'Zeitplan',
+    diary: 'Tagebuch',
+    goals: 'Ziele',
+    gmail: 'Gmail',
+    settings: 'Einstellungen',
+    newTask: 'Neue Aufgabe',
+    addMedia: 'Medien hinzufügen',
+    save: 'Speichern',
+    edit: 'Bearbeiten',
+    delete: 'Löschen',
+    language: 'Sprache',
+    clearData: 'Daten zurücksetzen',
+    milestones: 'Strategie & Meilensteine',
+    importGoal: 'Als Ziel importieren',
+    importTask: 'Als Aufgabe importieren',
+    progress: 'Meisterschaftsgrad'
+  }
+};
